@@ -1,3 +1,5 @@
+# How to use it?
+To start using UIHelper, add `using UKUIhelper;` to your script. All available methods are accessed with `UIHelper`.
 # "Create" Methods
 
 The "Create" methods, as their name suggests, creates an object and returns it.
@@ -18,4 +20,9 @@ UIHelper.CreateInputField();
 UIHelper.CreateSlider();
 
 UIHelper.CreateScrollbar();
+```
+# RectTranform extension
+UKUIHelper extends the RectTransform component to make some things easier. Currently, the only added feature is
+```cs
+RectTransform.SetAnchor(Anchor)
 ```
