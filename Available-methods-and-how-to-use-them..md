@@ -22,7 +22,8 @@ UIHelper.CreateSlider();
 UIHelper.CreateScrollbar();
 ```
 # RectTranform extension
-UKUIHelper extends the RectTransform component to make some things easier. Currently, the only added feature is
+UKUIHelper extends the RectTransform component to make some things easier. Currently, the only currently present feature is
 ```cs
-RectTransform.SetAnchor(Anchor)
+RectTransform.SetAnchor(AnchorPresets)
 ```
+It allows you to use Anchor presets with code
