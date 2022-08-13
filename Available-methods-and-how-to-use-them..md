@@ -27,11 +27,18 @@ LoadSprite loads an image from a path and transforms it into a ready-to-use spri
 UIHelper.LoadSprite(string path,Vector4 border,float pixelsPerunit)
 ```
 # RectTranform extension
-UKUIHelper extends the RectTransform component to make things easier. Currently, the only currently present feature is
+UKUIHelper extends the RectTransform component to make things easier. The currently present features are
 ```cs
+// Allows you to use anchor presets with code without touching anchorMin and anchorMax
 RectTransform.SetAnchor(AnchorPresets)
+// Allows you to control the pivot 
+RectTransform.SetPivot(PivotPresets)
+// Allows you to control the rect more precisely
+RectTransform.SetRect(Rect4)
 ```
-It allows you to use Anchor presets with code
+Rect4 is a struct comprised of 4 floats: top, bottom, left and right.
+They face inward, so take that into account when using it.
+If you use `RectTransform.SetRect()`, please refrain from using `RectTransform.sizeDelta` as they overwrite each other.
 # Exemples
 ```cs
 using BepInEx;
@@ -51,7 +58,7 @@ namespace Exemple
         private void Awake()
         {
             // Loads an image from the executable folder
-            sprite = UIHelper.LoadSprite(Directory.GetCurrentDirectory() + "sprite.png");
+            sprite = UIHelper.LoadSprite(Directory.GetCurrentDirectory() + "image.png");
             // Assign it to a new image
             // Don't forget that you need to parent any UI element to a canvas for hem to show up, i won't do that here because you might add them at different places 
             image = UIHelper.CreateImage();
