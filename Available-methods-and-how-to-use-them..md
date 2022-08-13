@@ -60,7 +60,7 @@ namespace Exemple
             // Loads an image from the executable folder
             sprite = UIHelper.LoadSprite(Directory.GetCurrentDirectory() + "image.png");
             // Assign it to a new image
-            // Don't forget that you need to parent any UI element to a canvas for hem to show up, i won't do that here because you might add them at different places 
+            // Don't forget that you need to parent any UI element to a canvas for them to show up, i won't do that here because you might add them differently 
             image = UIHelper.CreateImage();
             // Anchor it to the top
             image.GetComponent<RectTransform>().SetAnchor(AnchorPresets.TopCenter);
