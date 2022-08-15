@@ -24,7 +24,9 @@ UIHelper.CreateScrollbar();
 ```
 # The `CreateOverlay()` method
 
-The `CreateOverlay()` method is the only Create method with a parameter. It is set to false by default and allow you to make it persistent across scenes (Applies `DontDestroyOnLoad()`).
+The `CreateOverlay()` method is the only Create method with a parameter. It is set to false by default and allow you to make the canvas persistent across scenes (Applies `DontDestroyOnLoad()`). It returns a GameObject like all the other Create methods that has a Canvas, a CanvasScaler and a GraphicRaycaster.
+
+Note: The canvas created by this method will always render on top of other UI elements in the game. To change that, use the `sortingOrder` property of the Canvas component;
 
 # The `LoadSprite()` method
 LoadSprite loads an image from a path and transforms it into a ready-to-use sprite.
