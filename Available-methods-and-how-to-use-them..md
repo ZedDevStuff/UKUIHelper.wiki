@@ -1,5 +1,7 @@
 # How to use it?
-To start using UIHelper, add `using UKUIhelper;` to your script. All available methods are accessed with `UIHelper`.
+
+To start using UIHelper, reference it in you project and add `using UKUIhelper;` to your script(s). All available methods are accessed with the `UIHelper` class.
+
 # "Create" Methods
 
 The "Create" methods, as their name suggests, creates an object and returns it.
@@ -22,6 +24,7 @@ UIHelper.CreateSlider();
 
 UIHelper.CreateScrollbar();
 ```
+
 # The `CreateOverlay()` method
 
 The `CreateOverlay()` method is the only Create method with a parameter. It is set to false by default and allow you to make the canvas persistent across scenes (Applies `DontDestroyOnLoad()`). It returns a GameObject like all the other Create methods that has a Canvas, a CanvasScaler and a GraphicRaycaster.
@@ -29,6 +32,7 @@ The `CreateOverlay()` method is the only Create method with a parameter. It is s
 Note: The canvas created by this method will always render on top of other UI elements in the game. To change that, use the `sortingOrder` property of the Canvas component;
 
 # The `LoadSprite()` method
+
 LoadSprite loads an image from a path and transforms it into a ready-to-use sprite.
 ```cs
 UIHelper.LoadSprite(string path,Vector4 border,float pixelsPerUnit)
