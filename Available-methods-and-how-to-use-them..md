@@ -1,6 +1,6 @@
 # How to use it?
 
-To start using UIHelper, reference it in you project and add `using UKUIhelper;` to your script(s). All available methods are accessed with the `UIHelper` class.
+To start using UIHelper, reference it in you project add `using UKUIhelper;` and '[BepInDependency("zed.uk.uihelper")]' to your script(s) (The attribute is necessary for the mod to work). All available methods are accessed with the `UIHelper` class.
 
 # "Create" Methods
 
